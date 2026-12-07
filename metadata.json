@@ -1,0 +1,6 @@
+{
+  "name": "ZenMed - Dedicated Healthcare Assistance & Medical Vault",
+  "description": "Healthcare companion platform for patients and families: book dedicated hospital advocates, automate insurance and admission paperwork, secure encrypted records, and track recovery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
